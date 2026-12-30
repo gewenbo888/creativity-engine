@@ -223,6 +223,36 @@ function Body() {
         </div>
       </section>
 
+      <section className="border-t border-ink-100/10 bg-void-900/60 px-6 py-12 md:px-12">
+        <div className="mx-auto max-w-5xl rounded-2xl border border-iris-500/25 bg-void-950/90 p-6 sm:p-8">
+          <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-cyan-300">
+            <T v={{ en: "SOVEREIGN AI ARSENAL · PSYVERSE MONETIZATION", zh: "现实主权 · 硅基造币与开源工具栈" }} />
+          </div>
+          <h3 className="mt-2 text-2xl font-semibold text-ink-50">
+            <T v={{ en: "Turn Ideas into Account-Free Revenue Engines", zh: "把思想与认知结构直接编译为自托管现金流资产" }} />
+          </h3>
+          <div className="mt-5 grid gap-3 sm:grid-cols-3">
+            <a href="https://psyverse.fun/pay?src=creativity-engine&sku=master" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-iris-500/25 p-4 transition hover:border-iris-400">
+              <div className="font-mono text-[10px] uppercase tracking-wider text-ink-400"><T v={{ en: "FLAGSHIP TREATISE · $29 / ¥99", zh: "旗舰著作 · ¥99 / $29" }} /></div>
+              <div className="mt-1 text-sm font-semibold text-ink-50"><T v={{ en: "Reality Sovereignty Digital Edition →", zh: "《现实主权》五卷本数字自贩机 →" }} /></div>
+            </a>
+            <a href="https://psyverse.fun/pay?src=creativity-engine&sku=sovereign-ai&tier=starter#arsenal" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-cyan-400/40 p-4 transition hover:border-cyan-300">
+              <div className="font-mono text-[10px] uppercase tracking-wider text-cyan-300"><T v={{ en: "LOW-FRICTION ENTRY · $9 STARTER", zh: "低门槛体验 · $9 入门版" }} /></div>
+              <div className="mt-1 text-sm font-semibold text-ink-50"><T v={{ en: "$9 Top-5 Starter Pack →", zh: "$9 核心 5 件套体验版 →" }} /></div>
+            </a>
+            <a href="https://psyverse.fun/pay?src=creativity-engine&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-iris-500/25 p-4 transition hover:border-iris-400">
+              <div className="font-mono text-[10px] uppercase tracking-wider text-ink-400"><T v={{ en: "ALL-108-KIT · $59 VS $2,252", zh: "108 件套合辑 · $59 对比 $2,252" }} /></div>
+              <div className="mt-1 text-sm font-semibold text-ink-50"><T v={{ en: "Sovereign AI Hub (110 Tools · 108 Kits) →", zh: "Sovereign AI Hub（110 工具 · 108 源码包）→" }} /></div>
+            </a>
+          </div>
+          <div className="mt-4 flex flex-wrap gap-5 font-mono text-xs text-ink-400">
+            <a href="https://sovereign-ai.psyverse.fun/?src=creativity-engine" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-ink-100"><T v={{ en: "Browse 110 Live x402 APIs ↗", zh: "浏览 110 款在线工具 ↗" }} /></a>
+            <a href="https://ai-for-money.psyverse.fun/?src=creativity-engine" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-ink-100"><T v={{ en: "AI for Money Playbooks ↗", zh: "AI 搞钱实战配方库 ↗" }} /></a>
+            <a href="https://psyverse.fun/payment?src=creativity-engine" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-ink-100"><T v={{ en: "Official Settlement (WeChat · Alipay · USDC · PayPal) ↗", zh: "官方收款通道（微信 · 支付宝 · USDC · PayPal）↗" }} /></a>
+          </div>
+        </div>
+      </section>
+
       <footer className="border-t border-ink-100/10 bg-void-950 px-6 py-16 md:px-12">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 md:grid-cols-3">
           <div>
